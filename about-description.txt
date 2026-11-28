@@ -1,0 +1,1 @@
+One 1024x1024 poster summing up the world news of Saturday 28 November 2026: 38 stories led by the Afghan school blast in Kunar and the US blockade clash in the Gulf, with drawn scenes for the biggest leads, a world map with numbered pins, a UTC timeline strip and a date check, built with a pure-stdlib Python program that draws every pixel and letter itself.
